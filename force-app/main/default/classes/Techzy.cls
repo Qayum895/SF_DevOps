@@ -54,4 +54,4 @@ public with sharing class TechzySampleService {
         return successCount;
     }
 }
-//sample apex class created by ezas
+//sample apex class created by faheem
