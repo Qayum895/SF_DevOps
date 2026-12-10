@@ -4,5 +4,4 @@ public with sharing class Karthik {
     }
 }
 //We are covering the git commands like cherry-pick, rebase, merge, pull request, revert, reset, stash, and many more.
-
-//Teczhy Consultancy Services
+//Now we arev perfroming cherry-pick command to pick the commit from one branch and apply it to another branch.
