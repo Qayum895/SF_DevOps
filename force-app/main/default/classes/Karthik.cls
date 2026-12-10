@@ -3,4 +3,4 @@ public with sharing class Karthik {
 // file created by Hasan
     }
 }
-//TechZy Consulting
+//We are covering the git commands like cherry-pick, rebase, merge, pull request, revert, reset, stash, and many more.
