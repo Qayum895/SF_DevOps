@@ -4,5 +4,4 @@ public with sharing class Karthik {
     }
 }
 
-// Salesforce DevOps Training on Git Operations
-//Techzy
+//Now am perfroming the cherry-pick from Github Desktop
