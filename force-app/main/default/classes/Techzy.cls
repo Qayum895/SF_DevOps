@@ -54,4 +54,12 @@ public with sharing class TechzySampleService {
         return successCount;
     }
 }
-//sample apex class created by Hasan
+//Techzy Consulting Services :
+
+//Class modified by Qayum
+
+//Class modified by Karishma
+
+//Class modified by Banu
+
+//Class modified by Munaf
