@@ -54,12 +54,5 @@ public with sharing class TechzySampleService {
         return successCount;
     }
 }
-//Techzy Consulting Services :
 
-//Class modified by Qayum
-
-//Class modified by Karishma
-
-//Class modified by Banu
-
-//Class modified by Munaf
+// modified  squash by karishma
