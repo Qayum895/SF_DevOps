@@ -57,5 +57,3 @@ public with sharing class TechzySampleService {
 //sample apex class created by Hasan
 
 //Techzy consulting services
-
-//Created by Qayum
