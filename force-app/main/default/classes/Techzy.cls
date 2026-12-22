@@ -59,5 +59,3 @@ public with sharing class TechzySampleService {
 //Techzy consulting services
 
 //Created by Qayum
-
-//Created by Mohsin
